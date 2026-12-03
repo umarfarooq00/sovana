@@ -14,29 +14,36 @@
     "marquee_brand_strip": {
       "type": "marquee",
       "blocks": {
-        "add_text_UfbgMi": {
+        "add_text_YkMDLc": {
           "type": "add_text",
           "settings": {
-            "text": "☀️ Shop before they're gone!"
+            "text": "BUILT BY WOMEN. SUPPORTING WOMEN."
+          }
+        },
+        "add_text_MkbpVU": {
+          "type": "add_text",
+          "settings": {
+            "text": "Our last drop sold out in days. Don't miss this one."
           }
         },
         "add_text_NczQG6": {
           "type": "add_text",
           "settings": {
-            "text": "The Summer Drop is here!"
+            "text": "The Winter Drop is here!"
           }
         },
-        "add_text_8FALTU": {
+        "add_text_UfbgMi": {
           "type": "add_text",
           "settings": {
-            "text": "Grab yours before we sell out."
+            "text": "❄️ Once it's gone, it's gone for good."
           }
         }
       },
       "block_order": [
-        "add_text_UfbgMi",
+        "add_text_YkMDLc",
+        "add_text_MkbpVU",
         "add_text_NczQG6",
-        "add_text_8FALTU"
+        "add_text_UfbgMi"
       ],
       "settings": {
         "scroll_time": 50,
