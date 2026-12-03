@@ -15,9 +15,9 @@
       "settings": {
         "bg_type": "image",
         "bg_color": "#2a2018",
-        "bg_image": "shopify://shop_images/Sovana_Winter_Collection_Editorial.png",
+        "bg_image": "shopify://shop_images/Sovana_Winter_Collection_Editorial_1.png",
         "image_position": "top center",
-        "mobile_image": "shopify://shop_images/summer_portrait.png",
+        "mobile_image": "shopify://shop_images/Sovana_Winter_Collection_Editorial_2.png",
         "mobile_image_position": "center center",
         "bg_video_url": "",
         "show_overlay": true,
